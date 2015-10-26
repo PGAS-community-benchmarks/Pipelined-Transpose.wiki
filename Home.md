@@ -29,7 +29,7 @@ will shrink with N^2 and additional tiling would accelerate this effect.
 The GASPI implementation allows for fine-grain pipelining per source rank, does not require
 communication tiling and keeps communication buffers at their maximal size.
 ## Results
-
+![Infiniband FDR Fat Tree, Intel Ivy Bridge](https://github.com/PGAS-community-benchmarks/Pipelined-Transpose/wiki/Pipelined_Transpose.png)
 ## Community involvement
 We encourage the HPC community to provide new patterns or improve existing ones. No restrictions
 apply for either communication API or programming languages used in these improved patterns.
@@ -41,11 +41,11 @@ form) such that tiling yields corresponding performance gains.
 We are happy to include all those patterns/implementations in this Pipelined_transpose Release.
 ## Related Documentation
 ### MPI
--http://www.mpi-forum.org/docs/mpi-3.0/mpi30-report.pdf (MPI API)
--http://www.open-mpi.org/ (MPI Release)
--http://mvapich.cse.ohio-state.edu/news/https://computing.llnl.gov/tutorials/mpi/ (Tutorial)
+* http://www.mpi-forum.org/docs/mpi-3.0/mpi30-report.pdf (MPI API)
+* http://www.open-mpi.org/ (MPI Release)
+* http://mvapich.cse.ohio-state.edu/news/https://computing.llnl.gov/tutorials/mpi/ (Tutorial)
 
 ### GASPI
--http://www.gpi-site.com/gpi2/gaspi/ (GASPI API )
--https://github.com/cc-hpc-itwm/GPI-2 (GPI2 release, implements GASPI)
--https://github.com/cc-hpc-itwm/GPI-2/tree/next/tutorial (Tutorial)
+* http://www.gpi-site.com/gpi2/gaspi/ (GASPI API )
+* https://github.com/cc-hpc-itwm/GPI-2 (GPI2 release, implements GASPI)
+* https://github.com/cc-hpc-itwm/GPI-2/tree/next/tutorial (Tutorial)

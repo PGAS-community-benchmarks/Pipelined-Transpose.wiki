@@ -29,7 +29,10 @@ will shrink with N^2 and additional tiling would accelerate this effect.
 The GASPI implementation allows for fine-grain pipelining per source rank, does not require
 communication tiling and keeps communication buffers at their maximal size.
 ## Results
+
 ![Infiniband FDR Fat Tree, Intel Ivy Bridge](https://github.com/PGAS-community-benchmarks/Pipelined-Transpose/wiki/Pipelined_Transpose.png)
+![Infiniband FDR Fat Tree, Intel Ivy Bridge](https://github.com/PGAS-community-benchmarks/Pipelined-Transpose/wiki/Pipelined_Transpose_8192.png)
+
 ## Community involvement
 We encourage the HPC community to provide new patterns or improve existing ones. No restrictions
 apply for either communication API or programming languages used in these improved patterns.

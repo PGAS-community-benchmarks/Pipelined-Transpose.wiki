@@ -41,11 +41,11 @@ form) such that tiling yields corresponding performance gains.
 We are happy to include all those patterns/implementations in this Pipelined_transpose Release.
 ## Related Documentation
 ### MPI
-http://www.mpi-forum.org/docs/mpi-3.0/mpi30-report.pdf (MPI API)
-http://www.open-mpi.org/ (MPI Release)
-http://mvapich.cse.ohio-state.edu/news/https://computing.llnl.gov/tutorials/mpi/ (Tutorial)
+-http://www.mpi-forum.org/docs/mpi-3.0/mpi30-report.pdf (MPI API)
+-http://www.open-mpi.org/ (MPI Release)
+-http://mvapich.cse.ohio-state.edu/news/https://computing.llnl.gov/tutorials/mpi/ (Tutorial)
 
 ### GASPI
-http://www.gpi-site.com/gpi2/gaspi/ (GASPI API )
-https://github.com/cc-hpc-itwm/GPI-2 (GPI2 release, implements GASPI)
-https://github.com/cc-hpc-itwm/GPI-2/tree/next/tutorial (Tutorial)
+-http://www.gpi-site.com/gpi2/gaspi/ (GASPI API )
+-https://github.com/cc-hpc-itwm/GPI-2 (GPI2 release, implements GASPI)
+-https://github.com/cc-hpc-itwm/GPI-2/tree/next/tutorial (Tutorial)

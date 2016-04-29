@@ -32,6 +32,7 @@ communication tiling and keeps communication buffers at their maximal size.
 
 ![Infiniband FDR Fat Tree, Intel Ivy Bridge](https://github.com/PGAS-community-benchmarks/Pipelined-Transpose/wiki/Pipelined_Transpose.png)
 ![Infiniband FDR Fat Tree, Intel Ivy Bridge](https://github.com/PGAS-community-benchmarks/Pipelined-Transpose/wiki/Pipelined_Transpose_8192.png)
+![Infiniband FDR 7D Enhanced Hypercube, Intel Haswell](https://github.com/PGAS-community-benchmarks/Pipelined-Transpose/wiki/Transpose_IT4I.png)
 
 ## Community involvement
 We encourage the HPC community to provide new patterns or improve existing ones. No restrictions
